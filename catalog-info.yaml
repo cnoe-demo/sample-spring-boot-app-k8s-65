@@ -1,0 +1,23 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: sample-spring-boot-app-k8s-65
+  title: sample-spring-boot-app-k8s-65
+  annotations:
+    circleci.com/project-slug: github/cnoe-demo/sample-spring-boot-app-k8s-65
+    github.com/project-slug: cnoe-demo/sample-spring-boot-app-k8s-65
+    sonarqube.org/project-key: cnoe-demo_sample-spring-boot-app-k8s-65
+    backstage.io/kubernetes-id: sample-spring-boot-app-k8s-65
+    argocd/app-name: sample-spring-boot-app-k8s-65
+    prometheus.io/rule: container_memory_usage_bytes{pod=~"sample-spring-boot-app-k8s-65-.*"}|pod,rate(container_cpu_usage_seconds_total{pod=~"sample-spring-boot-app-k8s-65-.*"}[5m])|pod
+  tags:
+    - spring-boot
+    - java
+    - maven
+    - circleci
+    - renovate
+    - sonarqube
+spec:
+  type: service
+  owner: cnoe-001@example.org 
+  lifecycle: experimental
